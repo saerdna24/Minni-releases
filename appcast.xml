@@ -3,6 +3,25 @@
     <channel>
         <title>Minni</title>
         <item>
+            <title>1.6.2</title>
+            <pubDate>Sun, 27 Dec 2026 21:36:33 +0100</pubDate>
+            <sparkle:version>186</sparkle:version>
+            <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[**Neu in 1.6.2:** Diese Version bereitet Minni für die Verteilung auf iPhone und iPad über TestFlight vor. Auf dem Mac ändert sich für Sie nichts.
+
+**New in 1.6.2:** This version prepares Minni for distribution on iPhone and iPad through TestFlight. Nothing changes for you on the Mac.
+]]></description>
+            <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.2/Minni-1.6.2.zip" length="5932190" type="application/octet-stream" sparkle:edSignature="IhdHW/u/lgQ9oNGEJ22ZHDvsn7g4xwBcyC2xiAlnPidCRFszUjqTOEWGC35NsXC57L5FcAO1qJD+F1Lf1cVOBg=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.2/Minni186-182.delta" sparkle:deltaFrom="182" length="16854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qO84Poi3KG8om+6rj8Pt+DmsnhXFGcEz0q0qneISK4VLDJ8TJKrMxJzZ4hnYMC2wnCc7BlFckiISmNblYljXCg=="/>
+                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.2/Minni186-175.delta" sparkle:deltaFrom="175" length="780034" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gzC3JI8hcGw+yJfh+0HFCQEBGcaCInt7F0O8FK68PJc3tSYAWQWA5VLjrf1XPOFFG8Rd+c65PExByVt/AFaEAg=="/>
+                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.2/Minni186-170.delta" sparkle:deltaFrom="170" length="1112982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6UucTNv7Vov/zYzYaowVei9qmp+Fwr8sqeI3r1s/xLmB3fRifvPtuWQXVKxEIdDiNCcvvfXoquYJqSJnfTZhBQ=="/>
+                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.2/Minni186-161.delta" sparkle:deltaFrom="161" length="1306374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="7SWacPU3/SciP3RVFqcFoeHkC/0CtMKhr9o3hucSi5K5O9oZ74oNCQFrbj8n2W7cZctOVjviluUhBTs8VkUPAA=="/>
+                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.2/Minni186-151.delta" sparkle:deltaFrom="151" length="1655374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hcHIPiSxyCeavF8uvUwbmFsJmzmbQfe+DCqNSqj78U0ZDQgm+DVjEYtqazrwZnF8gjxgA6MplNyNyCzhkjaCBQ=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>1.6.1</title>
             <pubDate>Tue, 22 Dec 2026 18:00:14 +0100</pubDate>
             <sparkle:version>182</sparkle:version>
@@ -38,25 +57,6 @@
                 <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.0/Minni175-151.delta" sparkle:deltaFrom="151" length="1555506" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="M6BEarbfmolL0rQRl/RLWo4YHndlKRRwANIVhHmyyvX6+lRxo5+JcFxzX7MLgULl1I2E5sc06Wkd8tZbJKhkCA=="/>
                 <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.0/Minni175-142.delta" sparkle:deltaFrom="142" length="1686186" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lf65AaGahkqXyoIVTWkZ3LLz6R3RhtP7W8cT5Br/kRQpV7sX3w19L82D9aUJOPuOcb5suOWn+tzlVp+hmt5/AA=="/>
                 <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.6.0/Minni175-130.delta" sparkle:deltaFrom="130" length="2138454" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gXN6iMSZ1bJemUfTXJ4pySJkxLwwBrUgdsTQam9RUs6eF6ayGKrxxTiaWr8zMDi8KiEx3MvS73lJaZT2R0WYAQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.5.0</title>
-            <pubDate>Thu, 19 Nov 2026 10:17:05 +0100</pubDate>
-            <sparkle:version>170</sparkle:version>
-            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.4</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[**Neu in 1.5.0:** Schnell erfassen: Auf dem Mac öffnet ⌃⌥Leertaste in jeder App ein kleines Feld. Sie tippen einen Gedanken, drücken den Zeilenschalter, und er ist in Minni gesichert. ⌘V im leeren Feld sichert sofort, was Sie kopiert haben. Auf dem iPhone sagen Sie zu Siri „Zu Minni hinzufügen“ oder legen „Zu Minni hinzufügen“ ins Kontrollzentrum, auf den Sperrbildschirm oder auf die Aktionstaste. Den Kurzbefehl auf dem Mac ändern Sie in den Einstellungen.
-
-**New in 1.5.0:** Quick capture: on the Mac, ⌃⌥Space opens a small panel over any app. Type a thought, press Return, and it's saved in Minni. ⌘V in the empty panel saves what you copied straight away. On the iPhone, say "Add to Minni" to Siri, or put "Add to Minni" in Control Center, on the Lock Screen or on the Action button. You can change the Mac shortcut in Settings.
-]]></description>
-            <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.5.0/Minni-1.5.0.zip" length="5611158" type="application/octet-stream" sparkle:edSignature="FRvWCE9Q9Mb9b7NCqGgLj8VMoPlxgc1X7pk1RgknTc4WB37dTtoblMtpNl7tTpotfyBDFPWQkuvqggTVNgGsCw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.5.0/Minni170-161.delta" sparkle:deltaFrom="161" length="901590" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vn/gbCUg2fdwYkicIRZoIeNWr78gA5yXAoK9+tPDfFknE2lC6cDJcN/mEHeHX999GULbHrSGNZByBk+BzIZNDg=="/>
-                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.5.0/Minni170-151.delta" sparkle:deltaFrom="151" length="1286950" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RBxADjhyN3Q2/3ABpqHz0987rPYfmpcB+uBD0fp60/jn/G4JFUdV92IuLJsMyv6zhxcAWW4ERiY84n6nQ6e4AA=="/>
-                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.5.0/Minni170-142.delta" sparkle:deltaFrom="142" length="1423414" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cxiaiiBA/+qqGUXjCDOuxm5Xy1d21LhOQmtBg3sjq7Xwp1GJ453KYt4ZPtH9NOGH8zNydv8/hFKSOrrJxCbBAA=="/>
-                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.5.0/Minni170-130.delta" sparkle:deltaFrom="130" length="1880402" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wT7pT93qHIhQo7ONcnVN26zrvdPAOjkO8S3P+iQKqX/qv+8O2MfeZl1cTKOLtM//+XcJqDVaRJu/ea4qT61fBg=="/>
-                <enclosure url="https://github.com/saerdna24/Minni-releases/releases/download/v1.5.0/Minni170-127.delta" sparkle:deltaFrom="127" length="1885682" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="977840" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Kd9UHf0hb3HqPH6p2of6491JNA1ju8cKnHtkvxrc9DUmIRT9MWJHKWBMq5It7w8Jb5fAjKUd6E1Sww9vMhxICw=="/>
             </sparkle:deltas>
         </item>
     </channel>
